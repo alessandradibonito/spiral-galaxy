@@ -1,6 +1,9 @@
 # spiral-galaxy
 A Python generative art project that uses Turtle Graphics, mathematical functions and colour manipulation to create a luminous spiral galaxy.
 The result is a star-filled galaxy with colourful spiral arms, a luminous central core and scattered cosmic dust.
+## Preview
+![Spiral Galaxy](images/galaxy.png)
+
 ## Built With
 
 - **Python** – Core programming language.
